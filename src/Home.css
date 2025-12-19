@@ -1,0 +1,66 @@
+/* HomePage.css */
+
+/* Base & body */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #0b1d3a; /* dark blue background */
+  color: #e6efff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container */
+.home-container {
+  background: #0f2447; /* slightly lighter dark blue */
+  padding: 50px 40px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+  width: 90%;
+  max-width: 600px;
+}
+
+/* Heading */
+.home-container h1 {
+  margin-bottom: 40px;
+  font-size: 2rem;
+  color: #ffffff;
+}
+
+/* Buttons */
+.home-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  text-decoration: none;
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(59, 130, 246, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .home-container {
+    padding: 30px 20px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
